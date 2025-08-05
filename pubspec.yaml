@@ -1,0 +1,22 @@
+name: daily_ledger
+description: A personal tour-wise daily ledger app.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.1.2
+  intl: ^0.19.0
+  image_picker: ^0.8.6  # Added for image picking functionality
+  photo_view: ^0.14.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
